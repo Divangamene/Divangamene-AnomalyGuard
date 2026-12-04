@@ -1,0 +1,89 @@
+# Datasets
+ data/
+#data/
+# datasets/
+# *.csv
+# *.parquet
+# *.zip
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+env/
+.venv/
+ENV/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Machine Learning model artifacts
+# Uncomment only the formats you want Git to ignore.
+# =========================
+# *.pkl
+# *.joblib
+# *.h5
+# *.hdf5
+# *.pt
+# *.pth
+# *.onnx
+# *.model
+
+# =========================
+# Datasets
+# Uncomment if these folders/files contain large or private data.
+# =========================
+# data/
+# datasets/
+# *.csv
+# *.parquet
+# *.zip
+
+# =========================
+# IDEs and editors
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Operating systems
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Environment variables and secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Testing and coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
